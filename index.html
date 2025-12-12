@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>주문서 작성 도우미</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <header>
+    <h1>주문서 메모</h1>
+  </header>
+
+  <main>
+    <div class="card">
+      <div class="card-header">
+        <h2>일반 매트</h2>
+        <div class="button-group">
+          <button onclick="copyContentFromPage('mattress.html')">복사</button>
+          <a href="/mattress">내용 확인</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="card-header">
+        <h2>일반 매트 및 프레임</h2>
+        <div class="button-group">
+          <button onclick="copyContentFromPage('mattress_frame.html')">복사</button>
+          <a href="/mattress_frame">내용 확인</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="card-header">
+        <h2>롤팩 매트</h2>
+        <div class="button-group">
+          <button onclick="copyContentFromPage('rollpack_mattress.html')">복사</button>
+          <a href="/rollpack_mattress">내용 확인</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="card-header">
+        <h2>롤팩 매트 및 프레임</h2>
+        <div class="button-group">
+          <button onclick="copyContentFromPage('rollpack_mattress_frame.html')">복사</button>
+          <a href="/rollpack_mattress_frame">내용 확인</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="card">
+        <div class="card-header">
+          <h2>할인 이벤트 진행</h2>
+          <div class="button-group">
+            <button onclick="copyContentFromPage('sale_event.html')">복사</button>
+            <a href="/sale_event">내용 확인</a>
+          </div>
+        </div>
+      </div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
